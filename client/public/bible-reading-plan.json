@@ -1,0 +1,147 @@
+{
+  "plan": [
+    {
+      "month": 1,
+      "monthName": "Janeiro",
+      "books": [
+        "Gênesis",
+        "Josué",
+        "Evangelho de São João",
+        "Colossenses"
+      ]
+    },
+    {
+      "month": 2,
+      "monthName": "Fevereiro",
+      "books": [
+        "Êxodo",
+        "Esdras",
+        "Neemias",
+        "Atos dos Apóstolos",
+        "Filipenses",
+        "II Timóteo"
+      ]
+    },
+    {
+      "month": 3,
+      "monthName": "Março",
+      "books": [
+        "Levítico",
+        "Salmo 119",
+        "Amós",
+        "Malaquias",
+        "Romanos",
+        "I Coríntios",
+        "Gálatas",
+        "I Timóteo",
+        "Hebreus",
+        "II João"
+      ]
+    },
+    {
+      "month": 4,
+      "monthName": "Abril",
+      "books": [
+        "Números",
+        "Ezequiel (01 a 39)",
+        "Evangelho de São Lucas"
+      ]
+    },
+    {
+      "month": 5,
+      "monthName": "Maio",
+      "books": [
+        "Deuteronômio",
+        "Provérbios",
+        "Eclesiastes",
+        "Oséias",
+        "Ageu",
+        "Santo Tiago",
+        "Santo Judas"
+      ]
+    },
+    {
+      "month": 6,
+      "monthName": "Junho",
+      "books": [
+        "Juízes",
+        "Rute",
+        "Ester",
+        "Jó",
+        "I Lamentações de Jeremias",
+        "Jonas",
+        "II Coríntios"
+      ]
+    },
+    {
+      "month": 7,
+      "monthName": "Julho",
+      "books": [
+        "I Samuel",
+        "II Samuel",
+        "I Reis",
+        "Evangelho de São Marcos",
+        "Tito",
+        "II Pedro"
+      ]
+    },
+    {
+      "month": 8,
+      "monthName": "Agosto",
+      "books": [
+        "II Reis",
+        "I Crônicas",
+        "II Crônicas",
+        "Obadias",
+        "Naum",
+        "Sofonias",
+        "Filemon",
+        "II João"
+      ]
+    },
+    {
+      "month": 9,
+      "monthName": "Setembro",
+      "books": [
+        "Salmo (até o capítulo 94)",
+        "I Pedro"
+      ]
+    },
+    {
+      "month": 10,
+      "monthName": "Outubro",
+      "books": [
+        "Isaías (até o cap. 47)",
+        "Jeremias"
+      ]
+    },
+    {
+      "month": 11,
+      "monthName": "Novembro",
+      "books": [
+        "Salmo (capítulos 95 à 118, 120 à 132, 137 à 144)",
+        "Cantares",
+        "Miquéias",
+        "Evangelho de São Mateus",
+        "Efésios",
+        "I Tessalonicenses"
+      ]
+    },
+    {
+      "month": 12,
+      "monthName": "Dezembro",
+      "books": [
+        "Salmo (capítulos 133 à 136, 145 à 150)",
+        "Isaías (capítulos 48 à 66)",
+        "Ezequiel (capítulos 40 à 48)",
+        "Daniel",
+        "Joel",
+        "Habacuque",
+        "Zacarias",
+        "II Tessalonicenses",
+        "I João",
+        "Apocalipse"
+      ]
+    }
+  ]
+}
